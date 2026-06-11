@@ -1,9 +1,10 @@
-import CampusInteligenteRedesign from './CampusInteligenteRedesign';
+import { AppProvider } from "./store/AppStore";
+import { AppShell } from "./components/layout/AppShell";
 
-function App() {
+export default function App() {
   return (
-    <CampusInteligenteRedesign />
-  )
+    <AppProvider>
+      <AppShell />
+    </AppProvider>
+  );
 }
-
-export default App;
