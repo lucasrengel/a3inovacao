@@ -1,73 +1,43 @@
-# React + TypeScript + Vite
+# a3inovacao — Protótipo de site para universidades
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Protótipo de interface web para universidades, desenvolvido como projeto acadêmico (A3) em **React + TypeScript + Vite**.
 
-Currently, two official plugins are available:
+O projeto explora uma estrutura componentizada com páginas, componentes reutilizáveis e store de estado global — servindo como base para um portal universitário.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Páginas
 
-## React Compiler
+- **Home** — visão geral do portal
+- **Assistant** — interface de assistente
+- **Documents** — área de documentos
+- **Simulation** — simulação de cenários
+- **Tracking** — acompanhamento
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tecnologias
 
-## Expanding the ESLint configuration
+- React + TypeScript
+- Vite
+- lucide-react (ícones)
+- Store de estado global (AppStore)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📦 Como rodar
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📁 Estrutura
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+src/
+├── components/   # UI reutilizável (layout, etc.)
+├── pages/        # Home, Assistant, Documents, Simulation, Tracking
+├── store/        # Estado global (AppStore)
+├── lib/          # Utilitários
+├── App.tsx
+└── main.tsx
+```
+
+---
+
+> Projeto acadêmico desenvolvido para a A3 da UNISUL.
